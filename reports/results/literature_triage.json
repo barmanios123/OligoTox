@@ -1,12 +1,12 @@
 {
   "note": "`dataset` and `unknown` stay open for a human to read. The classifier errs toward dataset, because a false positive costs five minutes and a false negative loses a dataset.",
   "counts": {
-    "dataset": 1,
+    "dataset": 3,
     "decided": 2,
-    "method": 13,
-    "reference": 2,
+    "method": 15,
+    "reference": 3,
     "review": 3,
-    "single_study": 23,
+    "single_study": 25,
     "unknown": 1
   },
   "assessed": {
@@ -366,6 +366,62 @@
       "title": "Allele-selective targeting of uromodulin by antisense oligonucleotides reduces aggregates and kidney damage in a mouse model of autosomal dominant tubulointerstitial kidney disease.",
       "year": "2026",
       "url": "https://europepmc.org/article/MED/43006237",
+      "verdict": "single_study",
+      "reason": "no panel or screen language; most likely one compound",
+      "read_from": "abstract"
+    },
+    "42337738": {
+      "title": "Antisense oligonucleotides targeting Ninjurin1 ameliorate the pathology of lead- and cadmium-induced chronic obstructive pulmonary disease in mice.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/42337738",
+      "verdict": "dataset",
+      "reason": "describes a screen or panel with a measured readout",
+      "read_from": "abstract"
+    },
+    "42857698": {
+      "title": "Gapmers targeting conserved SARS-CoV-2 single-stranded regions reduce viral load and reshape inflammatory macrophage responses.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/42857698",
+      "verdict": "dataset",
+      "reason": "panel language without a clear readout; kept open to be safe",
+      "read_from": "abstract"
+    },
+    "42924439": {
+      "title": "NEAT1 remodeling rewires the MYC degradation pathway.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/42924439",
+      "verdict": "method",
+      "reason": "a platform, chemistry or delivery paper rather than a dataset",
+      "read_from": "abstract"
+    },
+    "42878003": {
+      "title": "Chemically stabilized long antisense oligonucleotides perturb RNA exosome function.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/42878003",
+      "verdict": "method",
+      "reason": "a platform, chemistry or delivery paper rather than a dataset",
+      "read_from": "abstract"
+    },
+    "42906853": {
+      "title": "Suppression of Tau Tubulin Kinase 1 Mitigates Tau Phosphorylation, and A\u03b2 Mediated Neurotoxicity via Altered Kinase Network.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/42906853",
+      "verdict": "single_study",
+      "reason": "no panel or screen language; most likely one compound",
+      "read_from": "abstract"
+    },
+    "43026795": {
+      "title": "Mapping Aptamer Prototypes to the Unmet Gaps of Glioblastoma Care: From Circulating Cells to the Resection Cavity.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/43026795",
+      "verdict": "reference",
+      "reason": "a database or atlas; records events per drug, not outcomes per sequence",
+      "read_from": "abstract"
+    },
+    "43023029": {
+      "title": "Predicting the impact of phosphorothioate chirality on the structure and function of oligonucleotide therapeutics.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/43023029",
       "verdict": "single_study",
       "reason": "no panel or screen language; most likely one compound",
       "read_from": "abstract"

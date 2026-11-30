@@ -1,10 +1,16 @@
 {
-  "checked": "2026-11-16T14:46:25.652162+00:00",
+  "checked": "2026-11-30T18:20:48.796572+00:00",
   "since": "2024-01-01",
   "min_score": 5,
   "note": "Leads, not sources. A candidate becomes ingestible only once its readout direction and label threshold are declared in data/registry/sources.json.",
   "new_this_run": [
-    "43006237"
+    "42337738",
+    "42857698",
+    "42878003",
+    "42906853",
+    "42924439",
+    "43023029",
+    "43026795"
   ],
   "candidates": [
     {
@@ -118,6 +124,54 @@
         "describes a panel or screen, not one compound"
       ],
       "url": "https://europepmc.org/article/MED/42457920"
+    },
+    {
+      "id": "42337738",
+      "score": 8,
+      "year": "2026",
+      "title": "Antisense oligonucleotides targeting Ninjurin1 ameliorate the pathology of lead- and cadmium-induced chronic obstructive pulmonary disease in mice.",
+      "journal": "",
+      "doi": "10.1186/s12931-026-03762-8",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access",
+        "describes a panel or screen, not one compound"
+      ],
+      "url": "https://europepmc.org/article/MED/42337738"
+    },
+    {
+      "id": "42857698",
+      "score": 8,
+      "year": "2026",
+      "title": "Gapmers targeting conserved SARS-CoV-2 single-stranded regions reduce viral load and reshape inflammatory macrophage responses.",
+      "journal": "",
+      "doi": "10.1016/j.isci.2026.117639",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access",
+        "describes a panel or screen, not one compound"
+      ],
+      "url": "https://europepmc.org/article/MED/42857698"
+    },
+    {
+      "id": "42924439",
+      "score": 8,
+      "year": "2026",
+      "title": "NEAT1 remodeling rewires the MYC degradation pathway.",
+      "journal": "",
+      "doi": "10.1093/nar/gkag1015",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access",
+        "describes a panel or screen, not one compound"
+      ],
+      "url": "https://europepmc.org/article/MED/42924439"
     },
     {
       "id": "40214214",
@@ -691,6 +745,66 @@
         "open access"
       ],
       "url": "https://europepmc.org/article/MED/43006237"
+    },
+    {
+      "id": "42878003",
+      "score": 5,
+      "year": "2026",
+      "title": "Chemically stabilized long antisense oligonucleotides perturb RNA exosome function.",
+      "journal": "",
+      "doi": "10.1093/nar/gkag990",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access"
+      ],
+      "url": "https://europepmc.org/article/MED/42878003"
+    },
+    {
+      "id": "42906853",
+      "score": 5,
+      "year": "2026",
+      "title": "Suppression of Tau Tubulin Kinase 1 Mitigates Tau Phosphorylation, and A\u03b2 Mediated Neurotoxicity via Altered Kinase Network.",
+      "journal": "",
+      "doi": "10.1016/j.mcpro.2026.101683",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access"
+      ],
+      "url": "https://europepmc.org/article/MED/42906853"
+    },
+    {
+      "id": "43026795",
+      "score": 5,
+      "year": "2026",
+      "title": "Mapping Aptamer Prototypes to the Unmet Gaps of Glioblastoma Care: From Circulating Cells to the Resection Cavity.",
+      "journal": "",
+      "doi": "10.3390/cancers18213474",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access"
+      ],
+      "url": "https://europepmc.org/article/MED/43026795"
+    },
+    {
+      "id": "43023029",
+      "score": 5,
+      "year": "2026",
+      "title": "Predicting the impact of phosphorothioate chirality on the structure and function of oligonucleotide therapeutics.",
+      "journal": "",
+      "doi": "10.1016/j.omtn.2026.103155",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access"
+      ],
+      "url": "https://europepmc.org/article/MED/43023029"
     }
   ]
 }

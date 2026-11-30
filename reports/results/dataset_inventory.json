@@ -124,7 +124,7 @@
       "usable_for_training": false,
       "blocked_by": "declared present but missing at data/external/patent_hepatotox.csv",
       "sequences": 396,
-      "remote": "reachable (200)"
+      "remote": "HTTP 503"
     },
     {
       "name": "dieckmann_2017_lna_invitro",
