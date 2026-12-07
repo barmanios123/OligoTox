@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T18:25:25.739582Z",
+  "checked_at": "2026-12-07T18:32:21.784577Z",
   "healthy": false,
   "failed": [
     "sources_on_disk"
@@ -8,7 +8,7 @@
   "checks": {
     "history_fresh": {
       "ok": true,
-      "detail": "last run 0d 0h ago (19 runs logged)"
+      "detail": "last run 0d 0h ago (20 runs logged)"
     },
     "sources_on_disk": {
       "ok": false,
