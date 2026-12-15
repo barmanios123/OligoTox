@@ -1,7 +1,7 @@
 {
   "note": "`dataset` and `unknown` stay open for a human to read. The classifier errs toward dataset, because a false positive costs five minutes and a false negative loses a dataset.",
   "counts": {
-    "dataset": 3,
+    "dataset": 4,
     "decided": 2,
     "method": 15,
     "reference": 3,
@@ -424,6 +424,14 @@
       "url": "https://europepmc.org/article/MED/43023029",
       "verdict": "single_study",
       "reason": "no panel or screen language; most likely one compound",
+      "read_from": "abstract"
+    },
+    "43087020": {
+      "title": "Hereditary transthyretin amyloidosis with polyneuropathy (ATTRv-PN): integrating epidemiological insights with diagnostic and therapeutic progress.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/43087020",
+      "verdict": "dataset",
+      "reason": "panel language without a clear readout; kept open to be safe",
       "read_from": "abstract"
     }
   }
