@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T00:36:41.700790Z",
+  "checked_at": "2026-12-21T14:19:34.315975Z",
   "healthy": false,
   "failed": [
     "sources_on_disk"
@@ -8,7 +8,7 @@
   "checks": {
     "history_fresh": {
       "ok": true,
-      "detail": "last run 0d 0h ago (21 runs logged)"
+      "detail": "last run 0d 0h ago (22 runs logged)"
     },
     "sources_on_disk": {
       "ok": false,
@@ -20,7 +20,7 @@
     },
     "triage_clear": {
       "ok": true,
-      "detail": "all 53 monitored paper(s) assessed; 5 await a human read"
+      "detail": "all 55 monitored paper(s) assessed; 5 await a human read"
     },
     "evidence_consistent": {
       "ok": true,

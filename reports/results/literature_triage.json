@@ -3,10 +3,10 @@
   "counts": {
     "dataset": 4,
     "decided": 2,
-    "method": 15,
+    "method": 16,
     "reference": 3,
     "review": 3,
-    "single_study": 25,
+    "single_study": 26,
     "unknown": 1
   },
   "assessed": {
@@ -432,6 +432,22 @@
       "url": "https://europepmc.org/article/MED/43087020",
       "verdict": "dataset",
       "reason": "panel language without a clear readout; kept open to be safe",
+      "read_from": "abstract"
+    },
+    "43214874": {
+      "title": "Comparative analysis of acute antisense oligonucleotide neurotoxicity in human and mouse neuronal networks using multi-electrode arrays.",
+      "year": "2027",
+      "url": "https://europepmc.org/article/MED/43214874",
+      "verdict": "method",
+      "reason": "a platform, chemistry or delivery paper rather than a dataset",
+      "read_from": "abstract"
+    },
+    "43199417": {
+      "title": "Antisense oligonucleotides targeting transcription termination windows disrupt mRNA 3' end processing and decrease gene expression.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/43199417",
+      "verdict": "single_study",
+      "reason": "no panel or screen language; most likely one compound",
       "read_from": "abstract"
     }
   }
