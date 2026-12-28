@@ -6,7 +6,7 @@
     "method": 16,
     "reference": 3,
     "review": 3,
-    "single_study": 26,
+    "single_study": 27,
     "unknown": 1
   },
   "assessed": {
@@ -446,6 +446,14 @@
       "title": "Antisense oligonucleotides targeting transcription termination windows disrupt mRNA 3' end processing and decrease gene expression.",
       "year": "2026",
       "url": "https://europepmc.org/article/MED/43199417",
+      "verdict": "single_study",
+      "reason": "no panel or screen language; most likely one compound",
+      "read_from": "abstract"
+    },
+    "43225156": {
+      "title": "Transcriptomic analysis of breast tumors identifies the lncRNA ROCR as a regulator of cancer stem cell features.",
+      "year": "2026",
+      "url": "https://europepmc.org/article/MED/43225156",
       "verdict": "single_study",
       "reason": "no panel or screen language; most likely one compound",
       "read_from": "abstract"

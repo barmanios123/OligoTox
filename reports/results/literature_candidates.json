@@ -1,11 +1,10 @@
 {
-  "checked": "2026-12-21T14:13:00.886784+00:00",
+  "checked": "2026-12-28T15:34:13.156875+00:00",
   "since": "2024-01-01",
   "min_score": 5,
   "note": "Leads, not sources. A candidate becomes ingestible only once its readout direction and label threshold are declared in data/registry/sources.json.",
   "new_this_run": [
-    "43199417",
-    "43214874"
+    "43225156"
   ],
   "candidates": [
     {
@@ -845,6 +844,21 @@
         "open access"
       ],
       "url": "https://europepmc.org/article/MED/43199417"
+    },
+    {
+      "id": "43225156",
+      "score": 5,
+      "year": "2026",
+      "title": "Transcriptomic analysis of breast tumors identifies the lncRNA ROCR as a regulator of cancer stem cell features.",
+      "journal": "",
+      "doi": "10.3389/fcell.2026.1965055",
+      "open_access": true,
+      "has_supplementary": true,
+      "why": [
+        "has supplementary data",
+        "open access"
+      ],
+      "url": "https://europepmc.org/article/MED/43225156"
     }
   ]
 }

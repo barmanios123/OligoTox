@@ -168,7 +168,7 @@
       "usable_for_training": false,
       "blocked_by": "assessed and unusable; see its registry note",
       "sequences": null,
-      "remote": "reachable (200)"
+      "remote": "HTTP 503"
     }
   ]
 }
